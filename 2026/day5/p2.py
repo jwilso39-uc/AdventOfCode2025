@@ -108,10 +108,7 @@ while True:
         break
 
     #i think it's ok to not copy here
-    print(f"From {starts}, was able to get to {next}")
     starts = next
-
-    sleep(1)
     
 print(sum(sols))
 
