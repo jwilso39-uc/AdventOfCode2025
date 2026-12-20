@@ -1,5 +1,8 @@
+import os
+from dotenv import load_dotenv
 import requests
-SESSION_COOKIE = "53616c7465645f5f00eb92e40c3e8203648e23ee072ce796e6eb04a8d61ee84aa95c898be3d3a6f0fe29ca362d6f9dcfbaf99c873f0631df63f6f39d4096e489"
+load_dotenv()
+SESSION_COOKIE = os.environ["AOC_SESSION"]
 response = requests.get("https://adventofcode.com/2025/day/3/input", cookies = {'session': SESSION_COOKIE})
 
 if response.status_code == 200:
