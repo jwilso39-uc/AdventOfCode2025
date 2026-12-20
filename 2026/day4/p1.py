@@ -8,9 +8,6 @@ if response.status_code == 200:
 else:
     print(f"Error: {response.status_code}")
 
-data = input.replace('\n', '')
-print(data)
-
 key = {"r": 0, "o": 1, "y": 2, "g": 3, "b": 4, "v": 5}
 revkey = {v: k for k, v in key.items()}
 
