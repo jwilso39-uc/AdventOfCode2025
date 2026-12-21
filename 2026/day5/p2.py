@@ -1,6 +1,5 @@
 import os
 from enum import Enum
-from time import sleep
 
 import requests
 from dotenv import load_dotenv
